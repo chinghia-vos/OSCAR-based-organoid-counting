@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.cache/
+*.h5
+*.sav
+.venv/
